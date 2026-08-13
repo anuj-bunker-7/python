@@ -1,0 +1,10 @@
+ch="Nikunj"
+# print(ch[0])
+# print(ch[0:5])
+# print(ch[0:5:2])
+# print(ch[-5:-2])
+# print(ch[:2:1])
+# print(ch[2::])
+# print(ch[-1:-7:-1])
+print("Nikunj".split("k"))
+print(ch)
